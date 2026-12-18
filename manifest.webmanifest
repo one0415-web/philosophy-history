@@ -1,0 +1,19 @@
+{
+  "name": "동서양 철학사",
+  "short_name": "철학사",
+  "description": "고대부터 현대까지 동양과 서양 36명의 철학자와 그 사상을 비교하는 학습 앱",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F0E4",
+  "theme_color": "#B4412B",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
