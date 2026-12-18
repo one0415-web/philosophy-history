@@ -218,6 +218,10 @@ const state = {
 };
 
 function figureIllustration(figure) {
+  if (figure.image) {
+    return `<img class="king-art king-photo" src="${figure.image}" alt="${figure.name} 초상" loading="lazy" />`;
+  }
+
   const accent = groupOf(figure).accent;
 
   return `
@@ -355,6 +359,12 @@ function figureCard(figure) {
                   : ''
               }
               ${figure.quote ? `<blockquote class="quote-box">“${figure.quote}”</blockquote>` : ''}
+              ${
+                figure.legacy
+                  ? `<h3 class="event-heading world">의의와 영향</h3>
+              <p class="works-line">${figure.legacy}</p>`
+                  : ''
+              }
             </div>`
           : ''
       }
